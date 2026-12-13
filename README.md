@@ -4,4 +4,4 @@
 A pixel-art post-apocalyptic survival game for Android and Windows.
 
 - Сайт / Website: https://mikitamozyr-alt.github.io/ashen-wastes/
-- Скачать / Download: [Releases](https://github.com/mikitamozyr-alt/ashen-wastes/releases/latest)
+- Скачать / Download: [Android APK](download/AshenWastes.apk) · [Windows ZIP](download/AshenWastes_Windows.zip)
